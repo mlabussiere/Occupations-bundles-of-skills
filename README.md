@@ -1,7 +1,7 @@
 ## **Replication code for the paper "Are occupations ``bundles of skills''? Identifying latent skill profiles in the labor market using topic modeling"**
 
 ### General Information
-This repository contains replication code for the paper "Are occupations ``bundles of skills''? Identifying latent skill profiles in the labor market using topic modeling".
+This repository contains replication code for the paper ["Are occupations ``bundles of skills''? Identifying latent skill profiles in the labor market using topic modeling"](https://sociologicalscience.com/articles-v13-13-362/) published in *Sociological Science* (doi 10.15195/v13.a16).
 The code is released under the MIT License to facilitate reuse and reproducibility.
 
 #### Conda Environment Setup
